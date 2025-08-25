@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "customerName": "Tester",
+    "items": [
+      "X"
+    ],
+    "status": "ready",
+    "createdAt": 1756152095262,
+    "readyAt": 1756152095538,
+    "pickedAt": null,
+    "history": [
+      {
+        "status": "placed",
+        "ts": 1756152095262
+      },
+      {
+        "status": "preparing",
+        "ts": 1756152095320
+      },
+      {
+        "status": "ready",
+        "ts": 1756152095538
+      }
+    ]
+  }
+]
